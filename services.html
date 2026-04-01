@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services - LuminexSolution</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%231ABC9C'/%3E%3Cstop offset='100%25' stop-color='%23877FAF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial Black, sans-serif' font-size='18' font-weight='700' fill='white' text-anchor='middle' dominant-baseline='middle'%3EL%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+    body { font-family: 'Inter', sans-serif; }
+    .heading-font { font-family: 'Space Grotesk', sans-serif; }
+
+    .hero-bg {
+      background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+    }
+
+    .service-card {
+      transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 25px 50px -12px rgb(26 188 156 / 0.25);
+      border-color: #1ABC9C;
+    }
+    .service-card:hover .icon-container {
+      background-color: #1ABC9C;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .gradient-btn {
+      background: linear-gradient(90deg, #1ABC9C, #877FAF);
+      transition: all 0.4s ease;
+    }
+    .gradient-btn:hover {
+      background: linear-gradient(90deg, #877FAF, #1ABC9C);
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px -5px rgb(26 188 156 / 0.3);
+    }
+
+    .nav-link {
+      position: relative;
+    }
+    .nav-link:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -2px;
+      left: 0;
+      background: #1ABC9C;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover:after { width: 100%; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+
+  <!-- Navbar -->
+  <nav class="hero-bg text-white sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-gradient-to-br from-[#1ABC9C] to-[#877FAF] rounded-2xl flex items-center justify-center text-white font-bold text-2xl">L</div>
+        <span class="text-2xl font-bold tracking-tight heading-font">Luminex<span class="text-[#1ABC9C]">Solution</span></span>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="/" class="nav-link text-white/80 hover:text-white">Home</a>
+        <a href="/aboutus.html" class="nav-link text-white/80 hover:text-white">About</a>
+        <a href="/services.html" class="nav-link text-[#1ABC9C] font-semibold">Services</a>
+        <a href="/pricing.html" class="nav-link text-white/80 hover:text-white">Pricing</a>
+        <a href="/contactus.html" class="nav-link text-white/80 hover:text-white">Contact</a>
+      </div>
+
+      <a href="/contactus.html" class="px-6 py-3 bg-white text-slate-900 rounded-full font-semibold hover:bg-slate-100 transition-all">
+        Book a Demo
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg text-white py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h1 class="text-6xl md:text-7xl font-bold heading-font tracking-tight">
+        Our <span class="bg-gradient-to-r from-[#1ABC9C] via-[#58A9A3] to-[#877FAF] bg-clip-text text-transparent">Services</span>
+      </h1>
+      <p class="mt-6 text-xl text-slate-300 max-w-3xl">
+        Comprehensive digital solutions engineered to automate your practice, attract new patients, and elevate your professional brand.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Card 1 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            💻
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Web Development</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Custom, lightning-fast websites built on modern frameworks. We ensure your practice looks premium, loads instantly, and works perfectly on every device.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            🔍
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">SEO for Doctors</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Data-driven Search Engine Optimization specifically tailored for healthcare. Rank #1 on Google when local patients search for your specialty.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            📅
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Online Appointment Booking</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Reduce phone calls by 60%. Implement secure, automated scheduling systems that sync perfectly with your clinic's existing calendar.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            💳
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Payment Gateway Integration</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Collect copays and consultation fees securely online before the appointment. Reduce no-shows and streamline your billing process.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            📊
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Dashboard & Analytics</h3>
+          <p class="text-slate-600 leading-relaxed">
+            Stop guessing. Get clear visual dashboards showing visitor traffic, conversion rates, and revenue metrics to make informed practice decisions.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card bg-white border border-slate-200 rounded-3xl p-8 h-full group">
+          <div class="icon-container w-14 h-14 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center text-3xl mb-6 transition-all group-hover:scale-110">
+            ✨
+          </div>
+          <h3 class="text-2xl font-semibold mb-4">Custom Brand Design</h3>
+          <p class="text-slate-600 leading-relaxed">
+            From logo creation to full visual identity. We craft professional, trustworthy brands that reflect your medical expertise and authority.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold heading-font mb-4">Need a custom solution?</h2>
+      <p class="text-lg text-slate-600 mb-10">
+        We understand every practice has unique needs. Let's discuss a tailored package for your clinic.
+      </p>
+      <a href="/contactus.html" class="gradient-btn inline-flex items-center px-10 py-4 rounded-full text-white font-semibold text-lg shadow-lg hover:shadow-xl">
+        Request Custom Quote
+      </a>
+    </div>
+  </section>
+
+ <footer class="bg-slate-950 text-slate-400 pt-20 pb-10">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+
+    <!-- Brand -->
+    <div>
+      <div class="flex items-center gap-3 text-white mb-6">
+        <div class="w-9 h-9 bg-gradient-to-br from-[#1ABC9C] to-[#58A9A3] rounded-2xl flex items-center justify-center text-white font-bold text-2xl">L</div>
+        <span class="text-2xl font-bold tracking-tight heading-font">
+          Luminex<span class="text-[#1ABC9C]">Solution</span>
+        </span>
+      </div>
+      <p class="text-sm leading-relaxed">
+        Empowering healthcare professionals with stunning digital presence, seamless booking systems, and data-driven marketing strategies.
+      </p>
+      <a href="/contactus.html" class="inline-block mt-8 px-8 py-3 bg-gradient-to-r from-[#1ABC9C] to-[#58A9A3] text-white rounded-full font-medium text-sm">
+        Get Started Today →
+      </a>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-white font-semibold mb-5">Quick Links</h4>
+      <div class="grid grid-cols-2 gap-y-3 text-sm">
+        <a href="/" class="hover:text-white">Home</a>
+        <a href="/aboutus.html" class="hover:text-white">About</a>
+        <a href="/services.html" class="hover:text-white">Services</a>
+        <a href="/pricing.html" class="hover:text-white">Pricing</a>
+        <a href="/contactus.html" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+
+    <!-- Contact + Map in same row -->
+    <div>
+      <h4 class="text-white font-semibold mb-5">Contact Us</h4>
+      <div class="flex gap-4">
+        <!-- Contact Details -->
+        <ul class="space-y-2 text-sm">
+          <li>luminexsolution1@gmail.com</li>
+          <li>+923267120863</li>
+          <li>Johar Town<br>Lahore, Punjab, Pakistan</li>
+        </ul>
+
+        <!-- Small Map -->
+       
+      </div>
+    </div>
+ <iframe 
+          src="https://maps.google.com/maps?q=Johar%20Town%20Lahore&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          class="w-50 h-50 rounded-lg border border-slate-800"
+          loading="lazy">
+        </iframe>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-slate-800 mt-16 pt-6">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between text-sm">
+
+      <!-- Left -->
+      <div></div>
+
+      <!-- Center -->
+      <div class="text-center text-slate-400">
+        © 2026 LuminexSolution. All rights reserved.
+      </div>
+
+      <!-- Right -->
+      <div class="flex gap-4 text-slate-500">
+        <a href="/privacypolicy.html" class="hover:text-white">Privacy Policy</a>
+        <span>•</span>
+        <a href="/termtouse.html" class="hover:text-white">Terms of Service</a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/923267120863" target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat with us</span>
+</a>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 50px;
+    font-size: 16px;
+    z-index: 1000;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    text-decoration: none;
+    animation: float 2s infinite ease-in-out;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float i {
+    font-size: 24px;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
+
+/* Smooth floating animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+</style>
+
+</body>
+</html>
